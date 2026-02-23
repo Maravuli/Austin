@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lulamo Austin | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<body>
+
+    <nav>
+        <div class="nav-brand">
+            <h1>Lulamo Austin</h1>
+            <p class="location">
+                <i class="fas fa-map-marker-alt"></i> Polokwane, South Africa
+            </p>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- Nav Links -->
+        <ul id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h2>Hello, I'm Lulamo 👋</h2>
+        <p>Software Developer | Database(SQL)</p>
+        <div class="cv-buttons">
+            <a href="Lulamo_Austin_CV.pdf" class="btn" target="_blank">👁 View CV</a>
+            <a href="Lulamo_Austin_CV.pdf" class="btn" download>⬇ Download CV</a>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <div id="about" class="card">
+            <h2>About Me</h2>
+            <p>
+                I am a motivated and detail-oriented Computer Science and Mathematics graduate from the University of
+                Limpopo, with a strong passion for technology, analytical problem-solving, and continuous learning. I
+                enjoy developing practical solutions that improve efficiency and user experience, and I am particularly
+                interested in software development, cloud security, and modern web technologies.
+
+                My academic background in both computing and mathematics has equipped me with strong logical reasoning,
+                quantitative analysis, and the ability to solve complex problems systematically. I thrive in
+                collaborative environments where innovation, adaptability, and critical thinking are valued, and I am
+                eager to contribute to an organization where I can grow professionally and make a meaningful impact.
+            </p>
+        </div>
+
+        <div id="skills" class="card">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li><i class="fab fa-python"></i> Python</li>
+                <li><i class="fab fa-js"></i> JavaScript</li>
+                <li><i class="fab fa-html5"></i> HTML5</li>
+                <li><i class="fab fa-css3-alt"></i> CSS3</li>
+                <li><i class="fas fa-database"></i> SQL & Databases</li>
+                <li><i class="fab fa-git-alt"></i> Git & Version Control</li>
+                <li><i class="fas fa-network-wired"></i> Networking Fundamentals</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Soft Skills</h2>
+
+            <ul class="soft-skills">
+                <li><i class="fas fa-comments"></i> Communication</li>
+                <li><i class="fas fa-users"></i> Teamwork</li>
+                <li><i class="fas fa-lightbulb"></i> Problem Solving</li>
+                <li><i class="fas fa-clock"></i> Time Management</li>
+                <li><i class="fas fa-brain"></i> Critical Thinking</li>
+                <li><i class="fas fa-handshake"></i> Adaptability</li>
+            </ul>
+        </div>
+
+        <div id="certifications" class="card">
+
+            <h2>Certifications</h2>
+
+            <div class="cert-grid">
+
+                <div class="cert-item">
+                    <h3>📜 Data Science 101</h3>
+                    <p>Issued by Cognitive Class (IBM Developer Skills Network)</p>
+                    <a href="Data_Science_101_Certificate.pdf" class="btn" target="_blank">
+                        View Certificate
+                    </a>
+                </div>
+
+                <div class="cert-item">
+                    <h3>📜 Data Science Tools</h3>
+                    <p>Issued by Cognitive Class (IBM Developer Skills Network)</p>
+                    <a href="Data_Science_Tools_Certificate.pdf" class="btn" target="_blank">
+                        View Certificate
+                    </a>
+                </div>
+
+
+            </div>
+        </div>
+
+
+        <div id="projects" class="card">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div>
+                    <h3>Patient Tracking System</h3>
+                    <p>Secure cloud-based patient record management.</p>
+                    <button class="btn" onclick="showAlert()">View Details</button>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="contact" class="card">
+            <h2>Contact Me</h2>
+
+            <div class="social-icons">
+                <a href="mailto:lulamoaustin01@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/Maravuli" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/lulamo-shivambu-20b17139b" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+
+
+            <button class="btn" onclick="contactMessage()">Say Hello</button>
+        </div>
+
+
+    </div>
+
+    <footer>
+        <p>© 2026 Lulamo Austin | Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
